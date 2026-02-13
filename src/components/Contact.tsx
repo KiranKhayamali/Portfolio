@@ -21,21 +21,25 @@ export default function Contact() {
             <h3>You can also contact me via:</h3>
             <ul className="contact-info">
                 <li>
-                    <FaPhone className="contact-icon" />
+                    <a href="tel:+9779845748352" className='icon-link'>
+                        <FaPhone className="contact-icon" />
+                    </a>
                     <div>
                         <span className='contact-label'>Phone:</span>
                         <span className='contact-value'>+977 9845748352</span>
                     </div> 
                 </li>
                 <li>
-                    <FaEnvelope className="contact-icon" />
+                    <a href="mailto:kirankhayamali@gmail.com" className='icon-link'>
+                        <FaEnvelope className="contact-icon" />
+                    </a>
                     <div>
                         <span className='contact-label'>Email:</span>
                         <a href="mailto:kirankhayamali@gmail.com" className='contact-value'>kirankhayamali@gmail.com</a>
                     </div>
                 </li>
                 <li>
-                    <a href="https://github.com/kiranKhayamali" target="_blank" rel="noopener noreferrer" className='contact-value'>
+                    <a href="https://github.com/kiranKhayamali" target="_blank" rel="noopener noreferrer" className='icon-link'>
                         <FaGithub className="contact-icon" />
                     </a>
                     <div>
@@ -44,7 +48,7 @@ export default function Contact() {
                     </div>
                 </li>
                 <li>
-                    <a href="https://www.linkedin.com/in/kiran-khayamali-95a9a4282/" target="_blank" rel="noopener noreferrer" className='contact-value'>
+                    <a href="https://www.linkedin.com/in/kiran-khayamali-95a9a4282/" target="_blank" rel="noopener noreferrer" className='icon-link'>
                         <FaLinkedin className="contact-icon" />
                     </a>
                     <div>
@@ -53,7 +57,7 @@ export default function Contact() {
                     </div>
                 </li>
                 <li>
-                    <a href="https://x.com/Ashura2059" target="_blank" rel="noopener noreferrer" className='contact-value'>
+                    <a href="https://x.com/Ashura2059" target="_blank" rel="noopener noreferrer" className='icon-link'>
                         <FaTwitter className="contact-icon" />
                     </a>
                     <div>

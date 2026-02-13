@@ -324,7 +324,7 @@ button:hover {
     border-radius: 12px;
     padding: 20px;
     color: var(--text-color);
-    transition:  0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .contact-info li:hover {
@@ -332,11 +332,35 @@ button:hover {
     box-shadow: var(--card-shadow);
 }
 
-.contact-icon {
-    width: 24px;
-    height: 24px;
+.icon-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
     background: var(--bg-color);
-    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-icon {
+    font-size: 22px;
+    color: var(--accent-color);
+    transition: all 0.3s ease;
+}
+
+.dark .contact-icon {
+    filter: drop-shadow(0 0 6px rba(255,255,255,0.3));
+}
+
+.icon-link:hover .contact-icon {
+    transform: scale(1.2) rotate(8deg);
+}
+
+.dark .icon-link:hover .contact-icon {
+    filter: drop-shadow(0 0 12px rgba(255,255,255,0.6));
 }
 
 .contact-label {
@@ -345,13 +369,25 @@ button:hover {
     color: var(--muted-color);
 }
 
-.value, .contact-info a {
+.contact-value{
     font-size: 15px;
     color: var(--text-color);
     text-decoration: none;
 }
 
-.contact-info a:hover {
+.contact-value:hover {
     text-decoration: underline;
     color: var(--accent-color);
+}
+
+* {
+  transition: 
+    background-color 0.8s ease,
+    color 0.8s ease,
+    border-color 0.8s ease,
+    box-shadow 0.8s ease;
+}
+
+.theme-transition {
+  transition: background 0.8s ease, color 0.8s ease;
 }
