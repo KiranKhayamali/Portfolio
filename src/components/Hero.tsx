@@ -4,11 +4,13 @@ export default function Hero() {
         <section className="hero">
             <div className="hero-left"> 
                 <h1>Hello!, I'm Kiran, a <span>passionate FullStack Developer</span></h1>
-                <p>Currently Studying in Khwopa Engineering College for Bachelor in Computer Engineering. </p>
+                <p>Building responsive, user-friendly websites and scalable web applications with modern technologies.</p>
                 <button>Contact Me!</button>
             </div>
             <div className="hero-right">
-                <div className="image-placeholder"></div>
+                <div className="image-placeholder">
+                    
+                </div>
             </div>
         </section>
     )
