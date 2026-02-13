@@ -12,6 +12,8 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 20px 80px;
+    background: var(--bg-color);
+    color: var(--text-color);
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -19,6 +21,7 @@ nav {
     display: flex;
     gap: 30px;
     list-style: none;
+    background: transparent;
     color: var(--muted-color);
 }
 
@@ -32,6 +35,8 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 80px;
+    background: var(--bg-color);
+    color: var(--text-color);
 }
 
 .hero-left h1 {
@@ -72,6 +77,8 @@ button:hover {
 
 .projects {
     padding: 80px;
+    background: var(--bg-color);
+    color: var(--text-color)
 }
 
 .project-grid {
@@ -101,7 +108,7 @@ button:hover {
     border: 1px solid var(--muted-color);
 }
 
-/* 
+
 body {
     background: var(--bg-color);
     color: var(--text-color);
@@ -109,18 +116,10 @@ body {
 }
 
 .dark {
-    --bg-color: #0f1117;
-    --card-color: #1a1d25;
-    --border-color: #2a2f3a;
-    --text-color: #e6e6e6;
-    --muted-color: #9aa0a6;
-    --accent-color: #a855f7;
-}
-.light {
-    --bg-color: #ffffff;
+    --bg-color: #F0F8FF;
     --card-color: #f5f5f5;
     --border-color: #e0e0e0;
     --text-color: #333333;
     --muted-color: #777777;
     --accent-color: #7c3aed;
-} */
+}
