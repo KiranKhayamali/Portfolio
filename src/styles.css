@@ -22,11 +22,86 @@ nav {
     color: var(--muted-color);
 }
 
-.nav-link li:hover {
+.nav-links li:hover {
     color: var(--accent-color);
     cursor: pointer;
 }
 
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+
+.hero-left h1 {
+    font-size: 40px;
+}
+
+.hero-left span {
+    color: var(--accent-color);
+}
+
+.hero-left p {
+    margin-top: 20px;
+    color: var(--muted-color);
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: 1px solid var(--accent-color);
+    background: transparent;
+    color: var(--accent-color);
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+button:hover {
+    background: var(--accent-color);
+    color: white;
+}
+
+.image-placeholder {
+    width: 300px;
+    height: 300px;
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.projects {
+    padding: 80px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.project-card {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.tech-list {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tech-list span {
+    font-size: 12px;
+    color: var(--muted-color);
+    border: 1px solid var(--muted-color);
+}
+
+/* 
 body {
     background: var(--bg-color);
     color: var(--text-color);
@@ -48,4 +123,4 @@ body {
     --text-color: #333333;
     --muted-color: #777777;
     --accent-color: #7c3aed;
-}
+} */

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react"
+import { Link } from "react-router-dom"
 
 export default function Navbar(){
     const [isDark, setIsDark] = useState<boolean>(() => {
@@ -21,8 +22,8 @@ export default function Navbar(){
             <div className="logo">Kiran</div>
 
             <ul className="nav-links">
-                <li>#home</li>
-                <li>#projects</li>
+                <li><Link to="/">#home</Link></li>
+                <li><Link to="/projects">#projects</Link></li>
                 <li>#about</li>
                 <li>#contact</li>
             </ul>
