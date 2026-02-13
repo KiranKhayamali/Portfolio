@@ -20,8 +20,21 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
     })
 
     useEffect(() => {
-        document.body.className = theme;
+        // Add transition class
+        document.body.classList.add("theme-transition");
+
+        // Remove old theme classes
+        document.body.classList.remove("light", "dark");
+
+        // Add new theme class
+        document.body.classList.add(theme);
         localStorage.setItem("theme", theme);
+
+        // Remove transition class after animation
+        const timeout = setTimeout(() => {
+        document.body.classList.remove("theme-transition");
+        }, 400);
+        return () => clearTimeout(timeout);
     }, [theme]);
 
     const toggleTheme = () => {
@@ -34,3 +47,4 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
         </ThemeContext.Provider>
     )
 }
+
