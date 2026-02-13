@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function Hero() {
 
     return (
@@ -5,7 +7,7 @@ export default function Hero() {
             <div className="hero-left"> 
                 <h1>Hello!, I'm Kiran, a <span>passionate FullStack Developer</span></h1>
                 <p>Building responsive, user-friendly websites and scalable web applications with modern technologies.</p>
-                <button>Contact Me!</button>
+                <Link to="/contact"><button>Contact Me!</button></Link>
             </div>
             <div className="hero-right">
                 <div className="image-placeholder">

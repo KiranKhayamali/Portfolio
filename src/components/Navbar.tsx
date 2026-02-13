@@ -32,8 +32,8 @@ export default function Navbar(){
             <ul className="nav-links">
                 <li><Link to="/">#home</Link></li>
                 <li><Link to="/projects">#projects</Link></li>
-                <li>#about</li>
-                <li>#contact</li>
+                <li><Link to="/about">#about</Link></li>
+                <li><Link to="/contact">#contact</Link></li>
             </ul>
 
             {/*using prev=>!prev instead of !isDark to ensure we are always toggling based on the most recent state, which is important in cases where state updates might be batched or when multiple updates happen in quick succession. (safer in async scenarios)*/}

@@ -99,6 +99,10 @@ button:hover {
     color: var(--text-color)
 }
 
+.projects h2 {
+    font-size: 32px;
+}
+
 .project-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -145,4 +149,209 @@ button:hover {
 .project-card:hover {
     transform: translateY(-5px);
     box-shadow: var(--card-shadow);
+}
+
+.about {
+    padding: 80px;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.about h2 {
+    font-size: 32px;
+}
+
+.about h3 {
+    font-size: 24px;
+    margin-top: 40px;
+}
+
+.about span {
+    color: var(--accent-color);
+}
+
+.about p {
+    margin-top: 20px;
+    color: var(--muted-color);
+}
+
+.about .skills {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.about .skills > li {
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: var(--card-shadow);
+}
+
+.about .skills > li:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--card-shadow);
+}
+
+.about .skills > li > ul {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+    display: grid;
+    gap: 8px;
+}
+
+.about .skills > li > ul > li {
+    color: var(--muted-color);
+    font-size: 14px;
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 6px 10px;
+    width: fit-content;
+}
+
+.about h4 {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.contact {
+    padding: 80px;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.contact h2 {
+    font-size: 32px;
+}
+
+.contact-form {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--card-color);
+}
+
+.contact-form label {
+    width: 100%;
+    max-width: 500px;
+    color: var(--text-color);
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--card-color);
+    color: var(--text-color);
+}
+
+.contact-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2);
+}
+
+.contact-form button {
+    margin-top: 10px;
+    padding: 12px 24px;
+    border: 1px solid var(--accent-color);
+    background: transparent;
+    color: var(--accent-color);
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-form button:hover {
+    background: var(--accent-color);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.contact-form button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2);
+}
+
+.contact p {
+    margin-top: 20px;
+    color: var(--muted-color);
+    font-size: 14px;
+}
+
+.contact h3 {
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+.contact-info {
+    list-style: none;
+    padding: 0;
+    margin-top: 40px;
+    margin:0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    color: var(--text-color);
+    transition:  0.3s ease;
+}
+
+.contact-info li:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--card-shadow);
+}
+
+.contact-icon {
+    width: 24px;
+    height: 24px;
+    background: var(--bg-color);
+    border-radius: 4px;
+}
+
+.contact-label {
+    display: block;
+    font-size: 14px;
+    color: var(--muted-color);
+}
+
+.value, .contact-info a {
+    font-size: 15px;
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+    color: var(--accent-color);
 }
