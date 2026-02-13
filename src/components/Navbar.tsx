@@ -3,10 +3,10 @@ import { Link } from "react-router-dom"
 
 export default function Navbar(){
     const [isDark, setIsDark] = useState<boolean>(() => {
-        const savedTheme = localStorage.getItem("theme") // localStorage is use to remember the user's theme preference even after they close the browser or refresh the page
-        return savedTheme === "dark"
-    })
-
+            const savedTheme = localStorage.getItem("theme") // localStorage is use to remember the user's theme preference even after they close the browser or refresh the page
+            return savedTheme === "dark"
+        })
+    
     useEffect(() => {
         if(isDark){
             document.body.classList.add("dark")
@@ -32,6 +32,7 @@ export default function Navbar(){
             <button onClick={() => setIsDark(prev => !prev)}> 
                 {isDark ? "Light Mode" : "Dark Mode"}
             </button>
+            
         </nav>
     )
 }
