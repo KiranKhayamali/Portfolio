@@ -24,7 +24,6 @@ export default function Navbar(){
     if (!context) return null; // or some fallback UI
 
     const { theme, toggleTheme } = context;
-    const isDark = theme === "dark";
 
     return (
         <nav>
