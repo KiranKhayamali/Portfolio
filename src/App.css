@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Custom Design System */
+:root {
+  --bg-main: #0f1117;
+  --bg-card: #161a23;
+  --border: #262b36;
+  --text-main: #e6e6e6;
+  --text-muted: #9ca3af;
+  --accent: #7c3aed;
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family: Inter, sans-serif;
+}
