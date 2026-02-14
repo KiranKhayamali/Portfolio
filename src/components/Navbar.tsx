@@ -26,25 +26,28 @@ export default function Navbar(){
     const { theme, toggleTheme } = context;
 
     return (
-        <nav>
-            <div className="logo">Kiran</div>
+        <header>
+            <nav>
 
-            <ul className="nav-links">
-                <li><Link to="/">#home</Link></li>
-                <li><Link to="/projects">#projects</Link></li>
-                <li><Link to="/about">#about</Link></li>
-                <li><Link to="/contact">#contact</Link></li>
-            </ul>
+                <div className="logo">Kiran</div>
 
-            {/*using prev=>!prev instead of !isDark to ensure we are always toggling based on the most recent state, which is important in cases where state updates might be batched or when multiple updates happen in quick succession. (safer in async scenarios)*/}
-            {/* without using context:
-            <button onClick={() => setIsDark(prev => !prev)}> 
-                {isDark ? "Light Mode" : "Dark Mode"}
-            </button> */}
-            <button onClick={toggleTheme}> 
-                {theme === "dark" ? "Light Mode" : "Dark Mode"}
-            </button>
+                <ul className="nav-links">
+                    <li><Link to="/">#home</Link></li>
+                    <li><Link to="/projects">#projects</Link></li>
+                    <li><Link to="/about">#about</Link></li>
+                    <li><Link to="/contact">#contact</Link></li>
+                </ul>
+
+                {/*using prev=>!prev instead of !isDark to ensure we are always toggling based on the most recent state, which is important in cases where state updates might be batched or when multiple updates happen in quick succession. (safer in async scenarios)*/}
+                {/* without using context:
+                <button onClick={() => setIsDark(prev => !prev)}> 
+                    {isDark ? "Light Mode" : "Dark Mode"}
+                </button> */}
+                <button onClick={toggleTheme}> 
+                    {theme === "dark" ? "Light Mode" : "Dark Mode"}
+                </button>
+            </nav>
+        </header>
             
-        </nav>
     )
 }
