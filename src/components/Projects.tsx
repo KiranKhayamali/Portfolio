@@ -1,29 +1,88 @@
 import ProjectCard from "./ProjectCard"
 
-type Tech = "React" | "Node" | "MongoDB" | "API" //type is great for unions, intersections and simpe objects
+//type is great for unions, intersections and simpe objects
+type Tech = "React" | "Node" |  "MongoDB" | "API" | "Express" | "Django" | "Tailwind CSS" | "CSS" | "Bootstrap" | "SQLite" | "TensorFlow"
 interface Project { //interface is better for component props and extensible objects
   id: number
   title: string
   description: string
   link: string
   tech: Tech[]
-}
+} 
 
 const projects: Project[] = [
   {
     id: 1,
-    title: "Blog Platform",
-    description: "Full MERN stack blog",
-    link: "https://github.com/KiranKhayamali/Calculator",
-    tech: ["React", "Node", "MongoDB"]
+    
+    title: "AgroFarm - Agricultural E-commerce Platform",
+    description: "A web application for managing agricultural products and services",
+    link: "https://github.com/KiranKhayamali/agroFarm/",
+    tech: ["Django", "CSS", "Bootstrap", "SQLite"]
   },
   {
     id: 2,
+    title: "Blog Platform",
+    description: "Full MERN stack blog",
+    link: "https://github.com/KiranKhayamali/60DaysLearningLSPP",
+    tech: ["React", "Node","Express", "MongoDB"]
+  },
+  {
+    id: 3,
+    title: "MediQ - Medical Queue Management System",
+    description: "Full MERN stack application for managing patient queues in hospitals",
+    link: "https://github.com/KiranKhayamali/ACIT-Hackathon",
+    tech: ["React", "Node", "Express", "MongoDB"]
+  },
+  {
+    id: 4,
+    title: "Note-Taking Web App",
+    description: "A web application for taking and organizing notes similar to google keep",
+    link: "https://github.com/KiranKhayamali/Note-Taking-Web-App",
+    tech: ["React", "Tailwind CSS"]
+  },
+  {
+    id: 5,
     title: "Recipe Finder",
     description: "Search recipes using API",
     link: "https://github.com/KiranKhayamali/Recipe-Finder",
     tech: ["React", "API"]
+  },
+  {
+    id: 6,
+    title: "Calculator",
+    description: "A web application for performing basic mathematical calculations",
+    link: "https://github.com/KiranKhayamali/Calculator",
+    tech: ["React", "CSS"] 
+  },
+  {
+    id: 7,
+    title: "BMI Calculator",
+    description: "A web application for calculating BMI",
+    link: "https://github.com/KiranKhayamali/BMI-Calculator",
+    tech: ["Django", "CSS"] 
+  },
+  {
+    id: 8,
+    title: "Optimal Group Classifier",
+    description: "A web application for classifying groups optimally using k-means clustering algorithm",
+    link: "https://github.com/KiranKhayamali/Hackathon",
+    tech: ["React", "CSS", "Django"] 
+  },
+  {
+    id: 9,
+    title: "Shruti2Bhasa - Nepali Audio to Text Transcription",
+    description: "A web application for transcribing Nepali audio to text",
+    link: "https://github.com/KiranKhayamali/Shruti2Bhasa",
+    tech:  ["CSS", "TensorFlow"] 
+  },
+  {
+    id: 10,
+    title: "Futsala - Futsal Court Booking System",
+    description: "A web application for booking futsal courts",
+    link: "https://github.com/Asymptoads/Futsal",
+    tech:  ["React", "Node", "Express", "MongoDB"] 
   }
+
 ]
 
 export default function Projects() {
