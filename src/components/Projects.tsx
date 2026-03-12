@@ -1,7 +1,7 @@
 import ProjectCard from "./ProjectCard"
 
 //type is great for unions, intersections and simpe objects
-type Tech = "React" | "Node" |  "MongoDB" | "API" | "Express" | "Django" | "Tailwind CSS" | "CSS" | "Bootstrap" | "SQLite" | "TensorFlow"
+type Tech = "React" | "Node" |  "MongoDB" | "API" | "Express" | "Django"| "FastAPI" | "Tailwind CSS" | "CSS" | "Bootstrap" | "SQLite" | "TensorFlow" | "PostgreSQL" | "Typescript" | "Socket.IO" | "Axios" | "Cheerio"
 interface Project { //interface is better for component props and extensible objects
   id: number
   title: string
@@ -12,12 +12,19 @@ interface Project { //interface is better for component props and extensible obj
 
 const projects: Project[] = [
   {
+    id: 0,
+    title: "Live Election Result Tracker", 
+    description: "A vibe-coded project for tracking and visualizing election results in real time.",
+    link: "https://live-election-result.netlify.app/",
+    tech: ["React", "Node", "Express", "MongoDB", "Typescript", "Socket.IO", "Axios", "Cheerio"]
+  },
+  {
     id: 1,
     
     title: "AgroFarm - Agricultural E-commerce Platform",
     description: "A web application for managing agricultural products and services",
     link: "https://github.com/KiranKhayamali/agroFarm/",
-    tech: ["Django", "CSS", "Bootstrap", "SQLite"]
+    tech: ["FastAPI", "CSS", "Bootstrap", "PostgreSQL"]
   },
   {
     id: 2,
@@ -37,21 +44,21 @@ const projects: Project[] = [
     id: 4,
     title: "Note-Taking Web App",
     description: "A web application for taking and organizing notes similar to google keep",
-    link: "https://github.com/KiranKhayamali/Note-Taking-Web-App",
+    link: "https://notes-xi-rose.vercel.app/",
     tech: ["React", "Tailwind CSS"]
   },
   {
     id: 5,
     title: "Recipe Finder",
     description: "Search recipes using API",
-    link: "https://github.com/KiranKhayamali/Recipe-Finder",
+    link: "https://recipe-finder-plum-three.vercel.app/",
     tech: ["React", "API"]
   },
   {
     id: 6,
     title: "Calculator",
     description: "A web application for performing basic mathematical calculations",
-    link: "https://github.com/KiranKhayamali/Calculator",
+    link: "https://calculator-three-lilac.vercel.app/",
     tech: ["React", "CSS"] 
   },
   {
@@ -59,7 +66,7 @@ const projects: Project[] = [
     title: "BMI Calculator",
     description: "A web application for calculating BMI",
     link: "https://github.com/KiranKhayamali/BMI-Calculator",
-    tech: ["Django", "CSS"] 
+    tech: ["Django", "CSS", "Bootstrap"] 
   },
   {
     id: 8,
